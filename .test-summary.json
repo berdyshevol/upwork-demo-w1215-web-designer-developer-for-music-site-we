@@ -1,0 +1,10 @@
+{
+  "total": 15,
+  "passing": 15,
+  "spec_files": [
+    "tests/apply.spec.ts",
+    "tests/home.spec.ts",
+    "tests/settings.spec.ts",
+    "tests/work.spec.ts"
+  ]
+}
